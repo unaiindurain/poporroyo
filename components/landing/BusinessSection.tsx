@@ -119,6 +119,12 @@ export default function BusinessSection() {
           <button className={`btn btn--primary btn--copy${copied ? ' is-copied' : ''}`} onClick={handleCopyEmail}>
             <span>{copied ? '¡CORREO COPIADO!' : email}</span>
           </button>
+          <p className="business__credit">
+            Página web hecha por{' '}
+            <a href="https://minirindu.com/" target="_blank" rel="noopener noreferrer">
+              minirindu.com
+            </a>
+          </p>
         </div>
       </div>
     </section>
